@@ -94,8 +94,8 @@
 		<p>Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:</p>
 		<p>
 			Andreas Seidemann<br />
-			Arabellastraße 19a,<br />
-			81925 München<br /><br />
+			Frauenstr. 30,<br />
+			80469 München<br /><br />
 			Telefon: +49 89 541 96 13 32<br />
 			E-Mail: a.seidemann@lswpg.de
 		</p>
