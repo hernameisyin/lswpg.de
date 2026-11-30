@@ -12,10 +12,15 @@
 
 	<footer>
 		<div class="footer_lg">
-			<p>&copy; 2023 Linner | Seidemann PartG mbB Wirtschaftsprüfungsgesellschaft <span>&bull;</span> <a href="/impressum">Impressum</a> <span>&bull;</span> <a href="/datenschutz">Datenschutz</a> <span>&bull;</span> <a href="/bildrechte">Bildrechte</a></p>
+			<p>
+				&copy; 2026 Linner | Seidemann PartG mbB Wirtschaftsprüfungsgesellschaft <span>&bull;</span>
+				<a href="/impressum">Impressum</a> <span>&bull;</span>
+				<a href="/datenschutz">Datenschutz</a> <span>&bull;</span>
+				<a href="/bildrechte">Bildrechte</a>
+			</p>
 		</div>
 		<div class="footer_mobile">
-			<p>&copy; 2023 Linner | Seidemann PartG mbB<br />Wirtschaftsprüfungsgesellschaft</p>
+			<p>&copy; 2026 Linner | Seidemann PartG mbB<br />Wirtschaftsprüfungsgesellschaft</p>
 			<ul>
 				<li><a href="/impressum">Impressum</a></li>
 				<li><a href="/datenschutz">Datenschutz</a></li>
@@ -47,8 +52,8 @@
 		justify-content: center;
 		align-items: center;
 		padding: 0.8rem;
-		background-color: #00336A;
-		color: #FFF;
+		background-color: #00336a;
+		color: #fff;
 
 		p {
 			margin: 0;
@@ -84,13 +89,13 @@
 
 				ul {
 					padding-left: 0;
-    				display: flex;
-    				flex-direction: column;
-    				text-align: center;
+					display: flex;
+					flex-direction: column;
+					text-align: center;
 					margin-top: 0.5rem;
 
 					li {
-						border-top: 1px solid #FFF;
+						border-top: 1px solid #fff;
 						list-style: none;
 						padding-top: 1rem;
 					}

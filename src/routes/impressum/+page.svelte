@@ -7,8 +7,8 @@
 	<h1>Impressum</h1>
 	<h2>Linner | Seidemann PartG mbB Wirtschaftsprüfungs&shy;gesellschaft</h2>
 	<p>
-		Arabellastraße 19 a<br />
-		81925 München
+		Frauenstr. 30<br />
+		80469 München
 	</p>
 	<p>
 		<b>Telefon:</b> + 49 89 599 88 483<br />
